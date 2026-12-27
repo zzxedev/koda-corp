@@ -9,7 +9,7 @@
 
   const APPS = {
     koda: { name: 'Koda', file: 'Koda-Setup-1.1.0.exe' },
-    web: { name: 'Koda Web', file: 'Koda-Web-Setup-1.1.0.exe' },
+    web: { name: 'Koda Web', file: 'Koda-Web-Setup-1.1.1.exe' },
   };
 
   const folder = () => {
