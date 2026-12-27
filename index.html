@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koda Corp</title>
+<meta name="description" content="Koda Corp makes Koda, a code editor, and Koda Web, a web browser. Download both for Windows 10 and 11.">
+<meta name="theme-color" content="#141518">
+<meta property="og:title" content="Koda Corp">
+<meta property="og:description" content="A code editor and a web browser for Windows. Download Koda and Koda Web.">
+<link rel="icon" href="assets/icon.png">
+<link rel="preload" href="assets/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Koda Corp, top of page">
+    <svg viewBox="0 0 512 512" aria-hidden="true"><use href="#mark"/></svg>Koda Corp
+  </a>
+  <nav aria-label="Main">
+    <a href="#koda">Koda</a>
+    <a href="#koda-web">Koda Web</a>
+    <a href="#install">Install</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="words">
+      <h1>Koda Corp makes a code editor and a web browser</h1>
+      <p>Write your project in Koda, then open it in Koda Web. Both run on Windows 10 and 11.</p>
+      <div class="get">
+        <div><a class="btn main" data-get="koda" href="downloads/Koda-Setup-1.1.0.exe" download>Download Koda</a><small>Code editor, 109 MB</small></div>
+        <div><a class="btn" data-get="web" href="downloads/Koda-Web-Setup-1.1.0.exe" download>Download Koda Web</a><small>Web browser, 107 MB</small></div>
+      </div>
+    </div>
+
+    <!-- The logo is two pieces that lock together: one shows Koda, the other shows Koda Web. -->
+    <svg class="split" viewBox="40 -12 432 536" role="img" aria-label="The Koda logo. Its upper half shows code open in Koda, its lower half shows the finished page open in Koda Web.">
+      <defs>
+        <path id="mark" fill="currentColor" fill-rule="evenodd" d="M298.6 1.0C306.3 -4.1 311.5 -1.8 311.5 6.8L311.5 118.3C311.5 122.8 309.3 127.6 306.0 130.2L239.0 182.4L442.0 249.3C451.6 252.4 458.0 260.5 458.0 269.5L458.0 321.8C458.0 330.7 452.8 340.1 445.2 345.1L197.1 508.3C180.8 518.8 172.4 513.1 176.2 493.9L206.6 385.6L240.0 294.6L74.7 357.1C62.3 361.8 54.0 356.2 54.0 343.3L54.0 180.5C54.0 170.3 59.8 159.6 68.4 153.8ZM239.0 182.9L333.2 291.5L228.0 362.6L262.0 284.6L267.2 282.0L149.5 253.3Z"/>
+        <clipPath id="upper"><path d="M298.6 1.0C306.3 -4.1 311.5 -1.8 311.5 6.8L311.5 118.3C311.5 122.8 309.3 127.6 306.0 130.2L239.0 182.4L149.5 253.3L267.2 282.0L240.0 294.6L74.7 357.1C62.3 361.8 54.0 356.2 54.0 343.3L54.0 180.5C54.0 170.3 59.8 159.6 68.4 153.8Z"/></clipPath>
+        <clipPath id="lower"><path d="M239.0 182.4L442.0 249.3C451.6 252.4 458.0 260.5 458.0 269.5L458.0 321.8C458.0 330.7 452.8 340.1 445.2 345.1L197.1 508.3C180.8 518.8 172.4 513.1 176.2 493.9L206.6 385.6L240.0 294.6L267.2 282.0L262.0 284.6L228.0 362.6L333.2 291.5Z"/></clipPath>
+      </defs>
+      <g class="piece a"><g clip-path="url(#upper)">
+        <rect x="40" y="-10" width="290" height="380" fill="#fafafb"/>
+        <image href="assets/hero-code.webp" x="52" y="-2" width="268" height="359" preserveAspectRatio="xMinYMin slice"/>
+      </g></g>
+      <g class="piece b"><g clip-path="url(#lower)">
+        <image href="assets/hero-page.webp" x="150" y="168" width="322" height="348" preserveAspectRatio="xMidYMid slice"/>
+      </g></g>
+    </svg>
+  </section>
+
+  <section class="app ide" id="koda">
+    <div class="intro">
+      <h2>Koda</h2>
+      <p>A desktop code editor with a terminal, Git, a debugger and an AI assistant. It opens plain folders, so your projects stay where they are.</p>
+      <div class="side"><a class="btn main" data-get="koda" href="downloads/Koda-Setup-1.1.0.exe" download>Download Koda</a><small>Version 1.1.0</small></div>
+    </div>
+    <img class="shot" src="assets/koda-editor.webp" width="2304" height="1444" alt="The Koda window, with the project explorer on the left and two JavaScript files open side by side. Color values in the code show a small swatch.">
+    <div class="pair">
+      <figure>
+        <img src="assets/koda-changes.webp" width="838" height="578" loading="lazy" alt="A file comparison in Koda. Old lines are red and new lines are green.">
+        <figcaption><h3>See what changed</h3><p>Stage, commit, switch branches and compare versions in the Git view. Marks in the margin show the lines you touched.</p></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/koda-terminal.webp" width="640" height="441" loading="lazy" alt="The Koda terminal after running a script and listing the Git history.">
+        <figcaption><h3>Run it on the spot</h3><p>Open a real terminal in the same window, or press Ctrl+F5 to run the current file. Node.js projects also get breakpoints and variables.</p></figcaption>
+      </figure>
+    </div>
+    <dl class="facts">
+      <div><dt>AI assistant</dt><dd>Works with a Claude API key, Claude Code, any OpenAI-compatible service, or Ollama on your own computer. It can ask before each change, and every message keeps a restore point.</dd></div>
+      <div><dt>MCP both ways</dt><dd>Give the assistant tools from MCP servers, or let Claude Desktop and Claude Code work inside Koda.</dd></div>
+      <div><dt>Live Server built in</dt><dd>Preview a page while you write it. Prettier, Emmet, bookmarks and Markdown preview are included too.</dd></div>
+      <div><dt>Languages and extensions</dt><dd>Colors 35 languages. Install themes, snippets and many extensions from the Open VSX catalog.</dd></div>
+    </dl>
+  </section>
+
+  <section class="app web" id="koda-web">
+    <div class="intro">
+      <h2>Koda Web</h2>
+      <p>A dark web browser built on Chromium, the engine behind Chrome. It blocks ads and trackers from the first launch.</p>
+      <div class="side"><a class="btn main" data-get="web" href="downloads/Koda-Web-Setup-1.1.0.exe" download>Download Koda Web</a><small>Version 1.1.0</small></div>
+    </div>
+    <img class="shot" src="assets/web-split.webp" width="2112" height="1380" loading="lazy" alt="Koda Web showing two pages side by side in one window, with a movable divider between them.">
+    <div class="wide">
+      <div>
+        <h3>Keep many tabs under control</h3>
+        <p>Name and color groups, pin the tabs you always need, or move the whole list to the side. Tabs you forget go to sleep and free their memory.</p>
+      </div>
+      <img src="assets/web-groups.webp" width="2112" height="700" loading="lazy" alt="The Koda Web tab bar with two named groups, Coast in blue and Drafts in orange.">
+    </div>
+    <dl class="facts">
+      <div><dt>Your data stays with you</dt><dd>Passwords are encrypted on your computer. Private windows leave no history, and each site has its own permissions.</dd></div>
+      <div><dt>Two pages at once</dt><dd>Split the window and drag the divider to give either page more room.</dd></div>
+      <div><dt>Reading and saving</dt><dd>Reader mode strips a page down to its text. Capture a full page as an image or save it as a PDF.</dd></div>
+      <div><dt>Bring your things</dt><dd>Import bookmarks from Chrome, Edge, Brave, Vivaldi or Opera, and passwords from a CSV file.</dd></div>
+    </dl>
+  </section>
+
+  <section class="install" id="install">
+    <h2>Install in three steps</h2>
+    <ol>
+      <li><h3>Open the file</h3><p>Find it in your Downloads folder and double-click it. You don’t need administrator rights.</p></li>
+      <li><h3>Get past the Windows warning</h3><p>Windows may say it protected your PC, because the installers are not signed yet. Choose <b>More info</b>, then <b>Run anyway</b>.</p></li>
+      <li><h3>Follow the installer</h3><p>Keep the suggested folder or pick another one. The app then appears in your Start menu.</p></li>
+    </ol>
+
+    <div class="check">
+      <div>
+        <h3>Check your download</h3>
+        <p>To be sure a file is the one published here, open PowerShell in your Downloads folder and run the command. The result must match the code below it.</p>
+      </div>
+      <div class="sums" id="sums">
+        <div class="sum">
+          <b>Koda 1.1.0</b>
+          <code>Get-FileHash Koda-Setup-1.1.0.exe</code>
+          <code class="hash">98017fa3619f8baefcb1dcc35178b5798a70723d70557e612a3c5bb2c5a34740</code>
+          <button type="button" class="btn small" data-copy="Get-FileHash Koda-Setup-1.1.0.exe">Copy command</button>
+        </div>
+        <div class="sum">
+          <b>Koda Web 1.1.0</b>
+          <code>Get-FileHash Koda-Web-Setup-1.1.0.exe</code>
+          <code class="hash">b4e8c7f36c7d3dc7dc1a48d4e7ee09392a1b2b2b9372eeb371f33d55550355db</code>
+          <button type="button" class="btn small" data-copy="Get-FileHash Koda-Web-Setup-1.1.0.exe">Copy command</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="know" id="good-to-know">
+    <h2>Good to know</h2>
+    <dl>
+      <div><dt>Which computers do they run on?</dt><dd>PCs with 64-bit Windows 10 or 11. There are no Mac, Linux or phone versions to download.</dd></div>
+      <div><dt>Which language are the apps in?</dt><dd>English and French. Each app follows your Windows language, and you can switch in its settings.</dd></div>
+      <div><dt>How do I get updates?</dt><dd>The apps don’t update themselves. Download the new installer here and run it over the old version. Your settings are kept.</dd></div>
+      <div><dt>Do streaming sites work in Koda Web?</dt><dd>Sites with protected video, such as Netflix and Disney+, won’t play. They need a component that Koda Web doesn’t include.</dd></div>
+      <div><dt>Can I use Chrome extensions?</dt><dd>You can load an unpacked extension from a folder in Koda Web. Some won’t work, and you can’t install from the Chrome Web Store.</dd></div>
+      <div><dt>What does the AI assistant send?</dt><dd>The files you attach go to the service you choose. With Ollama, they stay on your computer.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <div class="brand"><svg viewBox="0 0 512 512" aria-hidden="true"><use href="#mark"/></svg>Koda Corp</div>
+  <nav aria-label="Footer">
+    <a href="#koda">Koda</a>
+    <a href="#koda-web">Koda Web</a>
+    <a href="#install">Install</a>
+    <a href="#good-to-know">Good to know</a>
+  </nav>
+  <p>© 2026 Koda Corp. Koda is released under the MIT license. The page in the pictures is a sample project.</p>
+</footer>
+
+<aside class="note" id="note" role="status" hidden>
+  <div><b id="note-title"></b><p id="note-text"></p></div>
+  <div class="acts">
+    <a class="btn small main" id="note-go" hidden></a>
+    <button type="button" class="btn small" id="note-copy" hidden>Copy page link</button>
+    <button type="button" class="btn small" id="note-close">Close</button>
+  </div>
+</aside>
+
+<script src="site.js"></script>
+</body>
+</html>
